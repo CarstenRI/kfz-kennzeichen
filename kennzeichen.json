@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-01T11:16:23+00:00",
+  "generated": "2026-12-01T22:37:39+00:00",
   "source": "Wikipedia + Wikidata (merge)",
   "sources": {
     "wikipedia": "https://de.wikipedia.org/wiki/Liste_der_Kfz-Kennzeichen_in_Deutschland",
@@ -7,9 +7,9 @@
   },
   "count": 727,
   "stats": {
-    "added": 1,
-    "removed": 25,
-    "changed": 0,
+    "added": 0,
+    "removed": 0,
+    "changed": 1,
     "only_wikipedia": 727,
     "only_wikidata": 0,
     "conflicts_wp_won": 0
@@ -140,7 +140,7 @@
       "origin": "Aue (Sachsen)"
     },
     "AT": {
-      "name": "Landkreis Vorpommern-Greifswald",
+      "name": "Landkreis Mecklenburgische Seenplatte",
       "bundesland": "MV",
       "origin": "Altentreptow"
     },
